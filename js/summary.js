@@ -522,7 +522,7 @@ export function initSummary({ els, state, config, getItems }) {
         els.unitFacts.appendChild(lead);
         const link = document.createElement("a");
         link.href = sourceFor(unitItem, currency);
-        link.rel = "noopener";
+        link.rel = "noopener noreferrer";
         link.textContent = "source";
         els.unitFacts.append(`Price as of ${unitItem.asOf} (`, link, ").");
       }

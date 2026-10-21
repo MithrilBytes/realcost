@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+        content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="description" content="Enter your real salary and see everyday prices as the hours and minutes of working life they cost. Everything stays in your browser.">
   <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B0F17" media="(prefers-color-scheme: dark)">
@@ -258,7 +259,7 @@
         <span class="copied" id="copy-done" role="status"></span>
       </div>
       <p>
-        <a href="https://github.com/MithrilBytes/realcost" rel="noopener">Fork this on GitHub</a>
+        <a href="https://github.com/MithrilBytes/realcost" rel="noopener noreferrer">Fork this on GitHub</a>
         <span aria-hidden="true">&middot;</span> catalog as of <span id="data-asof">2026-09</span>
         <span aria-hidden="true">&middot;</span> <a href="LICENSE" rel="noopener">MIT license</a>
       </p>

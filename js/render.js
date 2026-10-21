@@ -87,7 +87,7 @@ export function renderGridLayout(gridEl, emptyEl, { items, state, onRemove }) {
       src.className = "src";
       const a = document.createElement("a");
       a.href = sourceFor(item, state.currency);
-      a.rel = "noopener";
+      a.rel = "noopener noreferrer";
       a.textContent = "source";
       if (item.note) a.title = item.note;
       src.append(a, ` · ${item.asOf}`);
